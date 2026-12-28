@@ -11,3 +11,5 @@ Telegram-бот на Python, который помогает отслежива�
 1. Установите библиотеку:
    ```bash
    pip install -r requirements.txt
+## Как запустить в терминале
+python main.py
